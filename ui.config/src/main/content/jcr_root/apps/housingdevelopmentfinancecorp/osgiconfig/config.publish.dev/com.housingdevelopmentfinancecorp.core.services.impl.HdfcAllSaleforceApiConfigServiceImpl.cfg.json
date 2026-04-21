@@ -1,0 +1,6 @@
+{
+  "allSaleforceApiAuthUrl": "https://hdfclimited--hdfcfull.sandbox.my.salesforce.com/services/oauth2/token?grant_type=password&client_id=PLACEHOLDER_CLIENT_ID&client_secret=PLACEHOLDER_CLIENT_SECRET&username=sflmsintegrationuser@hdfc.com.hdfcfull&password=PLACEHOLDER_PASSWORD",
+  "allSaleforceApiUrl": "https://hdfclimited--hdfcfull.sandbox.my.salesforce.com/services/data/v55.0/sobjects/Lead",
+  "allSaleforceApiKey": "",
+  "allSaleforceApiAuthKey": ""
+}
